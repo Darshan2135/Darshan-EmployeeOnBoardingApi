@@ -1,0 +1,11 @@
+.git
+.vs
+**/bin
+**/obj
+.env
+.env.*
+!.env.example
+*.user
+*.suo
+Logs
+logs

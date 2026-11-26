@@ -1,0 +1,15 @@
+# Environment secrets
+.env
+.env.*
+.env.example
+
+# .NET build output
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+
+# Application logs
+Logs/
+logs/
